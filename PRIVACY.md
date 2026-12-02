@@ -50,7 +50,7 @@ Bu işlemler için mağazaların kendi gizlilik politikaları geçerlidir:
 
 ## 6. Çocukların gizliliği
 
-Uygulama çocuklar tarafından da kullanılmak üzere tasarlanmıştır. Çocuklardan bilerek hiçbir kişisel veri toplanmaz; profil bilgileri yalnızca cihazda kalır. Satın almalar ebeveyn onayı sorusunun arkasındadır. Uygulamada reklam, sohbet, sosyal paylaşım veya dış bağlantı bulunmaz.
+Uygulama çocuklar tarafından da kullanılmak üzere tasarlanmıştır. Çocuklardan bilerek hiçbir kişisel veri toplanmaz; profil bilgileri yalnızca cihazda kalır. Satın almalar ebeveyn onayı sorusunun arkasındadır. Uygulamada reklam, sohbet veya sosyal paylaşım bulunmaz. Tek dış bağlantı ayarlardaki bu gizlilik politikasıdır ve o da ebeveyn onayı sorusunun arkasındadır.
 
 ## 7. Veri paylaşımı
 
@@ -79,6 +79,6 @@ Kelime Adası ("the app") is a mobile game for children and adults to learn Engl
 - **Speech:** words are read aloud by the device's own text-to-speech engine; nothing is recorded.
 - **Notifications:** optional local daily reminders, created on the device without the internet. They can be turned off in the app or in the device settings. The app uses the "run at startup" permission to restore the reminder after a restart.
 - **Purchases:** Premium is bought through Google Play or the Apple App Store. Payment is handled entirely by the store; the app only learns whether the subscription is active. A parental question is shown before any purchase. Subscriptions can be managed or cancelled in the store's subscription settings.
-- **Children:** the app is designed to be used by children. No personal information is knowingly collected from children; there are no ads, chat, social features or external links.
+- **Children:** the app is designed to be used by children. No personal information is knowingly collected from children; there are no ads, chat or social features; the only external link is this privacy policy in the settings, behind a parental question.
 - **Sharing:** no data is shared with, sold or transferred to third parties.
 - **Contact:** erdemkilic9734@gmail.com
